@@ -1,0 +1,58 @@
+.nav {
+  width: 100%;
+  padding: 24px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(to bottom, #111111, #080808);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Logo / title */
+.nav__logo {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.nav__logo-accent {
+  font-weight: 400;
+  opacity: 0.8;
+  font-size: 16px;
+}
+
+.nav__icon {
+    height: 50px;
+    width: 50px;
+}
+
+/* Right side buttons */
+.nav__links {
+  display: flex;
+  gap: 10px;
+}
+
+.nav__btn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.02);
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease, border-color 0.15s ease;
+}
+
+.nav__btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.28);
+  transform: translateY(-1px);
+}
+
+.nav__btn:active {
+  transform: translateY(0);
+  background: rgba(255, 255, 255, 0.16);
+}
